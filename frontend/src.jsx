@@ -54,7 +54,7 @@ function App(){
   const shown=notes.filter(n=>(n.title+' '+n.body).toLowerCase().includes(q.trim().toLowerCase()))
   const words=draft.body.trim().split(/\s+/).filter(Boolean).length
   return <main className={editing?'editing':''}>
-    <header><Layers size={28}/>Folio <small>Personal notebook</small></header>
+    <header><Layers size={28}/>Folio <small>My Personal notebook</small></header>
     {error&&<div role="alert">{error} {!ready&&<button onClick={load}>Retry</button>}</div>}
     {!ready? <p>{busy?'Opening notebook…':'Notebook offline'}</p>:<section>
       <aside>
